@@ -1,0 +1,19 @@
+{
+  "name": "imd-bulletin-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server/app.js",
+    "start:server": "node server/app.js",
+    "start:client": "cd client && npm run dev"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "docxtemplater": "^3.68.1",
+    "express": "^5.2.1",
+    "lodash": "^4.17.23",
+    "multer": "^2.0.2",
+    "pizzip": "^3.2.0",
+    "xlsx": "^0.18.5"
+  }
+}
